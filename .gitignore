@@ -1,0 +1,14 @@
+# Arquivos temporarios e caches do MATLAB / Simulink
+slprj/
+sfprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*.m~
+*.bak
+
+# Arquivos de sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
